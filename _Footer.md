@@ -1,1 +1,1 @@
-Glogin is the creation of [Vox Interactif Inc.](http://voxinteractif.com)
+Glogin is made by [Vox Interactif Inc.](http://voxinteractif.com)
