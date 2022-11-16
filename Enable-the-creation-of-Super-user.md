@@ -1,4 +1,4 @@
-Only a Super User can create another Super User. Select the Super User who will create the new super user accounts. This is **required** if a domain create can register a new user and those users are Super User.
+Only a Super User can create another Super User. Select the Super User who will make the new super user accounts. This is **required** if a domain can register a new user and those users are Super Users.
 
 ### To select the super user
 * Go to plugin and select Authentication - Glogin.
