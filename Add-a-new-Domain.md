@@ -7,7 +7,7 @@
 5. Click on the + after "Add Domain." A new form will appear.
 6. In the first field, Write the Domain name.
 7. If you check the second field, everyone with an email ending with the domain name will be able to connect. If it stays unchecked, new users will have to be created manually by an administrator before being able to connect.
-8. In the last field, select the default group for any new user with this domain. You should only select super user if you trust everyone who has access to this domain.
+8. In the last field, select the default group for any new user with this domain. **You should only select super user if you trust everyone** who has access to this domain.
 
 ***
 
